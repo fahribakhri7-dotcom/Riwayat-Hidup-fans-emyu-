@@ -1,1 +1,0 @@
-# Riwayat-Hidup-fans-emyu-
